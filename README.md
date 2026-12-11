@@ -53,7 +53,7 @@ Local Jupyter requires adapting the Colab Drive mount and paths; install depende
 | XQCNN-Crack | 99.00% | 0.9847 |
 | Classical ablation | 75.76% | 0.7581 |
 
-These are saved notebook results, not independently rerun. The hybrid report evaluates 4,096 examples; 4,122 were allocated to test, but `drop_last=True` excludes 26. The best classical model exceeds hybrid accuracy by 0.76 percentage points. The ablation gap is 23.24 percentage points, not proof of quantum advantage.
+These are saved notebook results. The hybrid report evaluates 4,096 examples; 4,122 were allocated to test, but `drop_last=True` excludes 26. The best classical model exceeds hybrid accuracy by 0.76 percentage points. The ablation gap is 23.24 percentage points, not proof of quantum advantage.
 
 ## Explainability
 Grad-CAM, Captum GradientSHAP, LIME and input-feature parameter shift attribution (PSA) are implemented. The saved PSA output has a 4 x 8 sensitivity matrix. The attribution method needs independent mathematical and empirical validation.
