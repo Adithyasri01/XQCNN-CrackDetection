@@ -1,0 +1,6 @@
+model,accuracy_percent,macro_f1,provenance
+Baseline CNN,99.07,0.9858,Original notebook saved output; not independently reproduced
+EfficientNetV2-S,99.68,0.9951,Original notebook saved output; not independently reproduced
+ResNet-50,99.76,0.9962,Original notebook saved output; not independently reproduced
+XQCNN-Crack,99,0.9847,Original notebook saved output; not independently reproduced
+Classical ablation,75.76,0.7581,Original notebook saved output; not independently reproduced

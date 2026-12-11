@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite it."
+title: "XQCNN-Crack: Explainable Hybrid Quantum-Classical Structural Crack Classification"
+authors:
+  - family-names: Sridhar
+    given-names: Adithya Kumar
